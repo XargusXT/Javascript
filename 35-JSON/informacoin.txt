@@ -1,0 +1,9 @@
+PAra la transmision de datos se usa JSON que significa Javascript Object notation
+Es un formato de texto,similar a un objeto de JS pero se usa para transmitir datos de un servidor a un objeto
+Es un formato de transmicion de datos estandarizado y que es ampliamente utilizado en aplicaciones web
+Aunque es parecido a como se construye un objeto en JS es independiente de un archivo Javascript
+Se escribe en una hoja aparte terminado en .json
+
+Se escribe entre todo entre {} y se usan comillas dobles,las simples no aplicaciones
+
+INtegracion de un objeto en Javascript para acceder a los datos de un archivo JSON

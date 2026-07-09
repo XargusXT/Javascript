@@ -1,0 +1,10 @@
+{
+    "Transporte":"auto",
+    "Matricula":"CUB-129384A",
+    "Informacion_usuario":{
+        "nombre":"Francis",
+        "edad":20,
+        "nacionalidad":"cubano"
+    },
+    "Kilometraje":"800Km"
+}

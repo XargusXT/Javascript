@@ -1,0 +1,3 @@
+Hacer que se hagan varias cosas a la vez,no como en la programacion sincrona que se generan una detras de la otra,aumentando la demora de la respuesta del programa
+
+Es necesario para la correcta ejecucion de la programacion con un navegador,ayuda a una mayor eficiencia

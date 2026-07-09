@@ -1,0 +1,2 @@
+haces un select y dentro de select varios aption,q fuera de la etiqueta van a 
+lo q se relaciona y en value lo q va a mostrar y lo q se va a guardar

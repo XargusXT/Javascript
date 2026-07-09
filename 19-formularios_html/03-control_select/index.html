@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h4>Colores de semaforo</h4>
+    <form >
+        <p><select id="select1" onchange="cambiarColor()">
+            <option value="puede continuar">Verde</option>
+            <option value="precuacion para detenerse">amarillo</option>
+            <option value="debe detenerse">rojo</option>
+        </select></p>
+        <!--En onchange se pone el nombre de la funcion q va ejecutar
+        de javascript-->
+        <p>Indice seleccionado: <input id="text1" type="text"></p>
+        <p>Color seleccionado <input id="text2" type="text"></p>
+        <p>Indicacion:<input id="text3" type="text"></p>
+
+        <script>
+            function cambiarColor(){
+                let seleccion=document.getElementById('select1');
+                document.getElementById('text1').value=seleccion.selectedIndex;//en guardaar como valor en texto 1 el indice de la seleccion
+                document.getElementById('text2').value=seleccion.options[seleccion.selectedIndex].text;//guardar como valor en texto dos ,en options,el texto de la seleccion.indice
+                document.getElementById('text3').value=seleccion.options[seleccion.selectedIndex].value;//guardar en text3 como valor ,en options el valor de la seleccion.indice
+
+            }
+        </script>
+    </form>
+    <!--los tipo select son elementos q nos permiten
+    realizar la seleccion de strings de listas-->
+</body>
+</html>

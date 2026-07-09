@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //Operadores logicos && ||
+        /*
+        && (y)
+        si a es verdadero y b es verdadero entonces retornara verdadero
+
+        || (o)
+        solo basta con que uno de los dos se cumpla para q retorne verdadero
+        */
+
+        let continente,edad;
+        continente=prompt("Ingresa tu continente");
+        edad=parseInt(prompt("Ingrese la edad:"));
+        if(continente=='America' && edad >=18){
+            document.writeln("Eres un adulto americano");
+        }else{
+            document.writeln("No eres un adulto americano");
+        }
+
+        let dia,mes,anio;
+
+        dia=prompt("Ingrese el dia");
+        mes=prompt("Ingrese el mes");
+        anio=prompt("Ingrese el anio");
+
+        dia=parseInt(dia);
+        mes=parseInt(mes);
+        anio=parseInt(anio);
+
+        if(mes==1 ||mes==2 || mes==3){
+            document.writeln("Pertenece al primer trimeste");
+        }else{
+            document.writeln('No pertenece al primer trimeste')
+        }
+    </script>
+</body>
+</html>

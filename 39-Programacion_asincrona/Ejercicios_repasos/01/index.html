@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="Mensaje" placeholder="Coloque  una notificacion. . ."><button id="boton" onclick="Gestionar">Enviar</button>
+    <ul id="lista"></ul>
+    <script>
+        let lista=document.getElementById('lista');
+        let boton=document.getElementById('boton');
+
+        function GestionarNotificacion(callback){
+            callback();
+        }
+
+        function MostrarNotificacion(){
+            let mensaje=document.getElementById('Mensaje ');
+            let item=document.createElement('li');
+            lista.textContent='escribiendo...';
+            lista.appendChild(item);
+                setTimeout(function(){
+                    item.textContent=mensaje;
+            lista.appendChild(item);
+            },2000);
+            
+        }
+
+        boton.addEventListener('click',GestionarNotificacion(MostrarNotificacion));
+    </script>
+</body>
+</html>

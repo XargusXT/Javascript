@@ -1,0 +1,17 @@
+Como escribir algo desde javascript en un html:
+
+se usa en html la etiqueta script que crea un enlace a la pagina web
+con javascript,luego escribir la siguiente sintaxis:
+
+<script>
+    document.write("//texto//");
+</script>
+
+document.write() como es logico,escribe en el documento lo q pongas
+como texto
+
+si lo quieres asociar a un js entonces en el script debes poner un src
+con el nombre del archivo
+
+<script src="archivo.js"></script>
+

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!--Eventos mas comunes
+    click-click en el boton
+    doble click-doble click en el boton
+    mouseover-cuando colocar el puntero sobre el boton
+    mousout-cuando sacas el mouse de sobre el boton
+    keydown-presionar una tecla
+    -->
+    <button id="Boton1">Haz Click aca</button>
+    <script>
+        let boton=document.getElementById('Boton1');//guardar el boton en una variable
+        boton.addEventListener('click',function(){//agregar Oyente de evento,dentro de esto se pone el tipo de evento ,y la funcion que va a hacer
+            alert('Hola');//contenido
+        });
+        boton.addEventListener('mouseover',function(){//al salir del boton se ejecuta la funcion
+            alert("Salio del boton");
+        })
+    </script>
+</body>
+</html>

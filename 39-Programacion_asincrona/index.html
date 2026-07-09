@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sincronia y asincronia</title>
+</head>
+<body>
+    
+    <script>
+        //accion 1
+        console.log('Inicio del codigo sincronico');
+
+        //accion 2
+        for(let f=0;f<10;f++){
+            console.log(f);
+        }
+
+        //accion 3
+        console.log('fin del codigo sincrono');
+
+        //accion 1
+        console.log('Inicio del codigo sincronico');
+
+        //accion 2
+        setTimeout(function(){
+            for(let f=0;f<10;f++){
+            console.log(f);
+        }
+        },0);//la diferencia de esto es la siguiente(cabe reclcar que es un evento asincronico),
+        /*
+        mientras q los ejemplos de sincronia bloqueaban los demas hasta que el anterior se realizara,este evento asincronico hace que primero se vean los textos
+        de console.log y luego el bucle,pq aunque espere milisegundos ,ya se generan antes de que pasen esos milisegundos las impresiones en pantalla y luego es 
+        q se genera la accion del bucle
+
+        Es como poner a hacer cosas a la vez,la primera que termine se muestra ,esa es la base de la programacion asincrona,pque se generan cosas en segundo plano
+        */
+
+        //accion 3
+        console.log('fin del codigo sincrono');
+
+        /*
+        Todo esto fue para aclarar lo que es la asincronia
+        */
+    </script>
+</body>
+</html>

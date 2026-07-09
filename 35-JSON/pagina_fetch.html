@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fetch</title>
+</head>
+<body>
+    <div id="nombre"></div>
+
+    <script>
+        let datosJson;
+        fetch('Persona.json')//colocar una ruta del archivo a alcanzar
+        .then(res=>res.json())//funcion then se ejecuta una vez que la promesa se haya resuelto exitosamente,se ejecuta cuando se cumpla lo de adentro,tambien se especifica una funcion anonima cuando la promesa de fetch('persona.json') sea resulta
+        //recibe como parametro el valor de la promesa resuelta
+        .then((salida) =>{
+            datosJson=salida;
+            let elemento=document.getElementById('nombre');
+        elemento.textContent=datosJson.nombre;
+        })
+        
+    </script>
+</body>
+</html>

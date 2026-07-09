@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" id="contenedor">
+        <input type="text" id="mensaje" placeholder="Escribe contra">
+        <button type="submit" id="enviar">Enviar</button>
+    </form>
+    <div id="mensajesChat">
+    </div>
+    
+    <!--actualizan el web site sin tener que recargarlo constatemente y se logra mediante la utilizacion websocket y http/2 server push-->
+    <script>
+        let socket=new WebSocket('ws://localhost:8080');//direccion de donde estara el servidor
+        //websocket es un protocolo en tiempo real que usa javascript y q nos permite la transmicion de datos de un navegador  a traves de un servidor,socket es un punto final de comunicacion de una red de computadoras
+        let mensaje=document.getElementById('mensaje');
+        let enviar=document.getElementById('enviar');
+
+        function MOstraarMEnsaje(contenido){
+            let contenedorMensajes=document.getElementById('contenedor');
+            let elemento=document.createElement('p');
+            elemento.innerText=contenido;
+            contenedorMensajes.appendChild(elemento);
+        }
+
+        enviar.onclick=function(){
+            let m=mensaje.value;
+            MOstraarMEnsaje(mensaje);
+            socket.send(m);
+        };
+
+        socket.onmessage=function(event){
+            let mensaje=event.data;
+            MOstraarMEnsaje(mensaje);
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,2 @@
+On blur ,permite generar una funcion que dira que hacer antes de realizar 
+una actividad

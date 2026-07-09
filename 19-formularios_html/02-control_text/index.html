@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h4>Acceso de usuarios</h4>
+    <form>
+        Ingrese usuario:
+        <br>
+        <input type="text" id="usaurio"><!--Espacio de texto para colocar el usuario-->
+        <br><br>
+        Ingrese clave:
+        <br>
+        <input type="passsword"><!--Tipo de elemento password para q no se vea lo q se escribe-->
+        <br><br>
+        <input type="button" value="confirmar" onclick="verificar()">
+    </form>
+    <script>
+        //los control text son para escribir un elemento en dicho especio
+        let control=0;
+        let contrasenia='acceso01';
+        function verificar(){
+            let clave=document.getElementById('clave').value;//se crea una variable clave q dentro de si se guarda un elemento por su id,se pone entre parentesis y corchetes sencillos
+            //getElementById significa mostrar elemento por id,pero en realidad lo q hace es guardar lo q hay en dicho valor
+            if(clave!=contrasenia || clave==""){//ahora ,si la clave q se guardo,es distinta de la contrasenia o esta vacia
+                alert('Clave incorrecta o vacia,intente de nuevo');//lanza un mensaje de alerta con dicho mensaje
+                control++;//control aumenta en uno
+                if(control>=3){ //si tiene 3 o mas de 3
+                    alert('Intentos agotados,acceso bloqueado\contactar a soporte tecnico')//entonces manda este
+                }
+            }
+            else{//si la contrasenia es correcta
+                window.open("http://www.google.com");//abre una pagina de google
+            }
+        }
+    </script>
+</body>
+</html>

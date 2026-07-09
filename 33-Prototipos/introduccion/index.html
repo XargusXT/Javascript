@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let perro={};//objeto vacio y es un prototipo,pq es un objeto plantilla q sirve para crear nuevos objetos
+        //ahora
+        let perro1={nombre:'Mack'};//se crea un objeto perro1
+        let perrito=Object.create(perro1);//ahora perrito es una instancia de perro
+        //SOLO LOS OBJETOS PROTOTIPOS TIENEN ALMACENADAS LAS PROPIEDADES Y LOS OBJETOS INSTANCIAS SON COMO 
+        //ENLACES PARA REFERENCIAR A UN OBJETO PROTOTIPO
+        //EL enlace para acceder a las propiedades del objeto prototipo es con una
+        //propiedad llamado proto del objeto instancia,osea perrito 
+        /*
+        perrito.__proto__
+        sale las propiedades q se referencias de perro1,ahora si hacces eso con perro1 entonces lo q hace
+        es poner algo distinto,pone unas propiedades  q saco de Object
+        */
+    </script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        /*
+        operadores de asignacion:
+        operadores de incrementos y decremento
+        operadores de comparacion
+
+        */
+        let a,b,sum,res,mult,div,resid,poten;
+        //pedir datos al usuario
+        a=parseInt(prompt('Ingrese el valor 1'));//Lo q se coloque va a ser llevado al valor q especifique el parse
+        b=parseInt(prompt('Ingrese el valor 2'));
+
+        //suma
+        sum=a+b;
+        document.writeln('Suma:',sum);
+        //resta
+        document.writeln('<br>');
+        res=a-b;
+        document.writeln(res);
+
+        document.writeln('<br>');
+        mult=a*b;
+        document.writeln(mult);
+
+        document.writeln('<br>');
+        div=a/b;
+        document.writeln(div);
+
+        document.writeln('<br>');
+        resid=a%b;
+        document.writeln(resid);
+
+        document.writeln('<br>');
+        poten=a**b;
+        document.writeln(poten);
+
+        //operadores de incremento
+
+        let x=1;
+        document.writeln('Valor de a: ',x);
+        document.writeln('<br>');
+        x++;//incrementa el valor en 1
+        document.writeln('Valor de a: ',x);
+        x+=1;//aumenta el valor de la variable dependiendo del numero q le coloques luego del +=
+        document.writeln('<br>');
+        document.writeln('Valor de a: ',x);
+        x--;//decrementa el valor de la variable en 1
+        document.writeln('<br>');
+        document.writeln('Valor de a: ',x);
+        x-=3;//disminuye el valor de la variable dependiendo del numero que se coloque
+        document.writeln('<br>');
+        document.writeln('Valor de a: ',x);
+        x*=2;//multiplica a la variable dependiendo del valor que se le coloque
+        document.writeln('<br>');
+        document.writeln('Valor de a: ',x);
+        x/=3;//divide a la variable dependiendo del valor q se le coloque
+        document.writeln('<br>');
+        document.writeln('Valor de a: ',x);
+        x**=2;//potencia a la variable dependiendo del valor q se le coloque
+        document.writeln('<br>');
+        document.writeln('Valor de a: ',x);
+
+        //operadores de comparacion
+        let valor1=20,valor2=10;
+        document.writeln(valor1 > valor2);//evalua si valor1 es mayor q valor 2
+        document.writeln('<br>');
+        document.writeln(valor1 < valor2);//evalua si valor1 es menor q valor 2
+        document.writeln('<br>');
+        document.writeln(valor1 == valor2);//evalua si valor1 es igual q valor 2
+        document.writeln('<br>');
+        document.writeln(valor1 != valor2);//evalua si valor1 es distinto a valor 2
+        document.writeln('<br>');
+        document.writeln(valor1 <= valor2);//evalua si valor1 es menor o igual a valor 2
+        document.writeln('<br>');
+        document.writeln(valor1 >= valor2);//evalua si valor1 es mayor o igual a valor 2
+        document.writeln('<br>');
+        
+
+    </script>
+</body>
+</html>

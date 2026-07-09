@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p><textarea id="texto" rows="10" cols="35" maxlength="140" onfocus="vaciar(this)"></textarea></p>
+    <!--MAxlength es para poner el valor maximo-->
+    <p>Caracteres disponibles:
+        <span id="cantidad">20</span>
+    </p>
+    <script>
+        document.getElementById('texto').addEventListener('keyup',caracteres);
+        //AddEventListener es un escuchador que va a estar enlazado a un objeto html en especifico
+        //esto se va a ejecutar cuando haya un evento especificado en este
+        //keyup,es el evento ,escuchando las teclas de nuestro teclado,va a capturar las pulsaciones de las teclas
+        //caracteres es una funcion q se va a llamar cada vez que se presione una tecla
+        function vaciar(valor){
+            valor.value='';
+        }
+
+        function caracteres(){
+            let cantidad=document.getElementById('texto').value.length;//se crea una variable que capta el value del textarea y cuenta su longitud
+            let disponibles=20-parseInt(cantidad);//se crea una funcion disponible que restara 20-cantidad en entero
+            document.getElementById('cantidad').innerHTML=disponibles//innerHTML es una funcion interna de javascript que permite ingresar al contenido interno de un elemento de cadena,permite obtener y establecer obtenido,se iguala a disponible
+            if(disponibles==0){
+                alert('Cantidad de caracteres agotados')
+            }
+        }
+    </script>
+</body>
+</html>

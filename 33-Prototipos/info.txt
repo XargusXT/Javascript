@@ -1,0 +1,8 @@
+Los prototipos son mecanismos mediante los cuales ,objetos de Javascript heredan 
+atributos los unos de los otros.
+
+un prototipo es un objeto es un objeto q se usa como plantilla y q tiene sus 
+propios atributos y q los objetos q vengan de estos heredan estas propiedades.
+
+Ademas ,un objeto prototipo puede recibir atributos de otros objetos prototipos
+

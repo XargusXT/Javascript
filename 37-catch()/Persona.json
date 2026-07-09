@@ -1,0 +1,15 @@
+{
+    "nombre":"Juan",
+    "edad":21,
+    "nacionalidad":"cubano",
+    "estudiante":false,
+    "direccion":{
+        "calle":"Avenida Primera no.555",
+        "ciudad":"Santo Domingo"
+    },
+    "telefono":[
+        "48724613",
+        "51366196",
+        "56150419"
+    ]
+}

@@ -1,0 +1,3 @@
+variable:contenedor de datos
+
+var: palabra reservada para almacenar datos

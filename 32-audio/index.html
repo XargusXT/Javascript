@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="number" id="numeroDeAlarma"><!--Crear un input q almacene un numero-->
+    <button onclick="ComenzarTiempo()">Alarma</button><!--Hacer un boton q cuando se toque active el metodo comenzar tiempo-->
+    <audio id="audio" ><!--INvocar a una etiqueta de audio-->
+        <!--Si quiero ver los controles de dicho audio entonces en la etiqueta de audio se pone //controls// en vez del id-->
+        <source src="audi/6YNTHMANE_ RXDXVIL - BRAZILIAN DANÇA PHONK(MP3_160K).mp3" type="audio/mpeg"><!--direccion del audio junto al tipo de audio-->
+        Sonido no habilitado<!--por si no es reproducible-->
+    </audio>
+    <script>
+        let sonidoAlarma=document.getElementById("audio");//guardo el audio en esta variable
+        function ComenzarTiempo(){
+            let segundos=document.getElementById('numeroDeAlarma').value;//guardo la variable de segundos con el valor del numero en el momento q decida sonar la Alarma
+            setTimeout(tiempocumplido,1000*segundos);//setTimeout se basa en un primer valor q llama a una funcion y un segundo valor q dice cuantos milisegundos(1000 milisegundos=1segundo) va a esperar para comenzar la ejecucion 
+        }
+        function tiempocumplido(){
+            sonidoAlarma.play();//para reproducir el sonido
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        /*
+        clases de javascript:elementos incorporados a javascript q no hacen nada
+        respecto a la herencia de prototipos pero mejoran la sintaxis.Es una funcion 
+        especial.
+
+        Hay 2 modos de definicion de clases:
+        -declaracion de clase
+        -expresion de clase
+        */
+
+        //declaracion de clase
+        class papel{
+            constructor(alto,ancho){
+                this.alto=alto;
+                this.ancho=ancho;
+            }
+        }
+
+        //expresiones de clases:
+        //anonima y nombrada
+
+        //anonima:se le llama asi debido a q aunque la variable tenga nombre,
+        //la clase como tal no tiene
+        let papel=class{
+            constructor(alto,ancho){
+                this.alto=alto;
+                this.ancho=ancho;
+            }
+        }
+
+        //nombrada
+        let papel= class Mipapel{
+            constructor(alto,ancho){
+                this.alto=alto;
+                this.ancho=ancho;
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <div id="nombre"></div>
+    <script>
+        /*
+        catch es un metodo que se utiliza en promesas para manejar posibles errores,forma de atrapar cualquier error en una promesa y realizar una accion en caso de que la promesa no se cumpla
+        dentro del catch se va a poner la referencia de un metodo que se va a encargar de hacer una accion al momento que se cumpla dicho catch
+        */
+
+        let jScriptDato;
+        fetch('perona.json')
+        .then(res=>res.json())
+        .then((salida)=>{
+            JScriptDato=salida;
+            let elementoTexto=document.getElementById('nombre');
+            elementoTexto.textContent=JScriptDato.direccion.calle;
+        })
+        .catch(function(error){alert(error)});/*Luego de hacer la consulta al servidor ,se trata de ejecutar las promesas correctamente,si hay algun error,entonces va al catch,
+        donde tendra como parametro una funcion anonima que tendra como parametro error,y dentro de la acccion a ejecutar se hara entonces un alert que dira el error*/
+    </script>
+</body>
+</html>

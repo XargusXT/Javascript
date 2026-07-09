@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <audio controls id="audio" src="" ></audio>
+    <br><!--Se deja vacia pq no se sabe exactamente-->
+    <select id="lista_canciones">
+        <option value="01. Lil Nas X - Old Town Road.mp3">01. Lil Nas X - Old Town Road</option>
+        <option value="04.Saraluna.mp3">04.Saraluna</option>
+        <option value="Tu Jardín Con Enanitos.mp3">Tu Jardín Con Enanitos</option>
+    </select>
+
+    <script>
+        let audio=document.getElementById('audio');
+        let lista_canciones=document.getElementById('lista_canciones');
+        lista_canciones.addEventListener('change',CambiarCancion);
+
+        function CambiarCancion(){
+            let cancion_elegida=lista_canciones.value;
+            audio.src=cancion_elegida;
+            audio.play();
+            let evento=new CustomEvent('CambioDeCancion');//evento personalizado
+            audio.dispatchEvent(evento);
+            audio.addEventListener('CambioDeCancion',mostrarCancion);
+
+            function mostrarCancion(){
+                console.log('Cancion actual:'+lista_canciones.value);
+            }
+        }
+    </script>
+</body>
+</html>

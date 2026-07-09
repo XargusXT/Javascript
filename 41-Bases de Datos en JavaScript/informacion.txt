@@ -1,0 +1,11 @@
+En toda aplicacion web hace falta al menos una base de datos
+Base de datos:Conjunto de datos organizados y estructurados  que pertenecen a un mismo contexto
+tipos:
+Bases de datos relacionales
+Bases de datos no relacionales
+
+Se diferencian en como se relacionan entre ellos,las tablas y demas
+Javascript en la parte del back-end ,cuenta con una gran cantidad de bibliotecas para la realizacion y conexiones con bases de datos
+
+PK-primary key,contiene el valor unico de una tablas
+FK Forzieng key,una llave de una tabla que tiene relacion con la PK de otra tabla para hacer referencias a esos elementos de esas tablas

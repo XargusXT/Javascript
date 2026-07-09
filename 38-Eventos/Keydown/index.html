@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="mitexto">
+    <script>
+        let texto=document.getElementById('mitexto');
+        function VerificaNumero(event){
+            //cada letra tiene un codigo asignado ademas de un simbolo,conocido como el codigo ASCII
+            if(event.keyCode<48 || event.keyCode>57){
+                event.preventDefault();
+            }
+        };
+
+        texto.addEventListener('keydown',VerificaNumero);
+
+        //keyup es cuando se suelta una tecla
+        //keypress es cuando se presiona y se suelta un boton
+        texto.addEventListener('keyup',function(event){
+            console.log('Entrada del usuario'+event.target.value);//se mostrara a nivel de consola el valor del boton presionado
+        })
+        texto.addEventListener('keypress',function(event){
+            console.log('Tecla presionada'+event.key);//muestra la letra
+        })
+    </script>
+</body>
+</html>

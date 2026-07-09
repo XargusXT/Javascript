@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        /*
+    Los arrays en JavaScript tienen indice numerico,longitud dinamica
+    ,son heterogeneos,
+    osea q puede tener cualquier tipo de dato,no solo un tipo
+    SOn tomados con las mismas propiedades de funciones que las listas
+    en estructura de datos en java
+    */
+    let numeros=[15,80,650,50.30,-10];//inicializando y declarando un array
+    document.writeln('elementos:',numeros);
+    document.writeln('<br>');
+
+    //para ver solo un elemento
+    document.writeln('Primer elemento:',numeros[0]);//para saber el ultimo se usa el -1 jejeje
+    document.writeln('<br>');
+
+    //para cambiar un elemento
+    numeros[0]=14;
+    document.writeln('Elementos:',numeros);
+    document.writeln('<br>');
+
+    let frutas=['manzanas','peras','naranjas','mangos'];
+    document.writeln('<br>');
+    document.writeln('Frutas:',frutas);
+
+    //metodos para trabajar con arrays
+
+    //ver cantidad de elementos
+    document.writeln('<br>');
+    document.writeln('Cantidad de elementos:',frutas.length());
+    document.writeln('<br>');
+
+    //ultimoo elemento
+    document.writeln('ultimo elemento: ',numeros[numeros.length-1]);
+    document.writeln('<br>');
+
+    //array en tipo texto
+    document.writeln('En string:',numeros.toString());
+    document.writeln('<br>');
+
+    //unir tipos d arrays
+    let letras=['a','b','c'];
+    let numericos=[1,2,3];
+    document.writeln('Array Alfanumerico:',letras.concat(numericos));
+    document.writeln('<br>');
+
+    //borrar un elemento de mi array
+    numeros.pop();
+    document.writeln(numeros);
+    document.writeln('<br>');
+
+    //agg un elemento al final
+    numeros.push(-10);
+    document.writeln(numeros)
+    document.writeln('<br>');
+
+    //eliminar primer elemento
+
+    numeros.shift();
+    document.writeln(numeros);
+    document.writeln('<br>');
+
+    //insertar elemento al inicio
+    numeros.unshift(1000);
+    document.writeln(numeros);
+    document.writeln('<br>');
+
+    //eliminar elementos a partir de una ubicacion de mi array
+    numeros.splice(2,3);//quiere decir q el primer valor esdonde empieza a eliminar y el segundo valor es cuantas posiciones eliminar
+    document.writeln(nummeros);
+    document.writeln('<br>');
+
+    //copiar un array
+    let cantidades=[100,200,300,400,500,600];
+    let copia=cantidades.slice(1,4);//toma desde la posicion 1 hasta la posicion antes de la 4
+    document.writeln('Array copia:',copia);
+    document.writeln('<br>');
+
+    //ordenar un array
+    document.writeln(frutas.sort());//trae organizado alfabeticamente el array
+
+    //ordenar un array en reversa
+    document.writeln(frutas.reverse());
+    </script>
+</body>
+</html>

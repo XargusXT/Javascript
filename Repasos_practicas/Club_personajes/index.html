@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personaje_favorito</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <img id="Logo" src="Logo.png" alt="">
+    <h1>Identifica a tu personaje favorito</h1>
+    <button id="boton" onclick="Mostrar()">Presiona para Mostrar</button>
+    <div id="container">
+        <div id="foto"></div>
+        <div id="nombre"></div>
+        <div id="edad"></div>
+        <div id="ocupacion"></div>
+        <div id="Pais"></div>
+    </div>
+
+    <script>
+        let dato;
+        let foto=document.createElement("img");
+        foto.src="Personaje.png";
+        function Mostrar(){
+            fetch('personaje.json')
+            .then(resp=>resp.json())
+            .then((salida)=>{
+                dato=salida;
+                let nombre=document.getElementById('nombre');
+                nombre.textContent=salida.nombre;
+
+                let edad=document.getElementById('edad');
+                edad.textContent=salida.edad;
+
+                let ocupacion=document.getElementById('ocupacion');
+                ocupacion.textContent=salida.profesion.ocupacion;
+
+                let Pais=document.getElementById('Pais');
+                Pais.textContent=salida.direccion.pais;
+
+                let imagen=document.getElementById('foto');
+                imagen.appendChild(foto);
+            })
+            .catch(function(error){alert(error)})
+        }
+    </script>
+</body>
+</html>

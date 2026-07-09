@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    get-obtiene un valor
+    set-modifica un valor
+
+    <script>
+        //el guion bajo delante de una variable indica q por convencion esa funcion
+        //o variable son privadas y necesitas de un getter o setter para modificarlas
+        //pero no nos va a asegurar q no sea modificada o mostrada,es como un aviso,pero es solo como una forma de decir q es mala practica
+        //que se tome esta variable y se modifique y se obtenga sin un metodo
+        class Ejemplo{
+            constructor(){
+                this._algo=0;
+            }
+
+            get algo(){//retorna el valor
+                return this._algo;
+            }
+
+            set algo(nuevo_valor){//modifica algo
+                this._algo=nuevo_valor;
+            }
+        }
+    </script>
+</body>
+</html>

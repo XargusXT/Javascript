@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!--
+    eventos de DOM mas usadas
+    event.target
+    event.currentTarget
+    event.PreventDefault
+    -->
+    <div id="div1">
+        <button id="Boton1">Haz Click aca</button>
+    </div>
+    <a href="https://www.google.com" id="enlace">Ir a googlw</a>
+    
+    <script>
+
+        let boton=document.getElementById('Boton1');
+        let div1=document.getElementById('div1');
+        let enlace1=document.getElementById('enlace1');
+        function mostrarMensaje(event){
+            alert(event.target);//mostrar la informacion del evento
+            alert(event.currentTarget);//currentTarget significa objetivo actual,osea que va a mostrar el objeto protagonista del evento
+        }
+
+        function Bloqueo(event){
+            event.preventDefault();
+            alert('Enlace deshabilitado')
+        }
+
+        enlace1.addEventListener('click',Bloqueo);
+        boton.addEventListener('click',mostrarMensaje);
+    </script>
+</body>
+</html>

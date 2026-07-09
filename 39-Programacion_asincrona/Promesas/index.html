@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        /*
+        Las promesas representan el valor que aun no estan disponibles,nos permiten realizar las operaciones asincronas en javascript
+        tinen tres fases:
+        pendiente,cumplida o fallida
+
+        pendiente:aun no se han resuelto o rechazado
+
+        cumplida:operacion resuelta
+
+        fallida:Cuando algo anda mal,recibes un mensaje de error
+        */
+
+        //crear la promesa
+        let miPromesa=new Promise(function(resolve,reject){//recibe una funcion que tiene deos parametros,resolve que es resuelto y reject que es rechazado
+            //resolve y reject son funciones que se ejecutaran si la promesa se resuelve o falla
+            setTimeout(function(){
+                let error=false;
+                if(error){
+                    reject('La promesa a fallado');
+                }else{
+                    resolve('La promesa se ha cumplido');//llamar a la funcion resolve con el mensaje ,esto parece una funcion ,pero recuerda que es una variable
+                //que es una instancia de promise
+                } 
+            })
+            miPromesa.then(function(resultado){
+                console.log(resultado);
+            });
+        }).catch(function(){
+            console.log(error);
+        })
+
+        //segundo ejemplo
+
+        let promesa1=new Promise(function(resolve,reject){
+            setTimeout(resolve,5000,'Saludos a todos')
+        });
+        let promesa2=new Promise(function(resolve,reject){
+            setTimeout(resolve,8000,'Otro saludo')
+        });
+
+        Promise.all([promesa1,promesa2])
+        .then(function(valores){
+            console.log(valores[0],valores[1]);
+        });
+        console.log('El codigo sigue su curso')
+        //toma a un array de promesas y va a esperar que estas dos se completen antes de continuar
+
+        //otro ejemplo
+        /*
+        llamada a una api para pedirle una lista de usuario
+        */
+
+        function ObtenerUsuarios(){
+            return new Promise(function(resolve,reject){
+                let xhr=new XMLHttpRequest();
+                xhr.open('GET','https://jsonplaceholder.typicode.com/users');//abrir una peticion http ,pedira una operacion como get,update,insert o delete y una direccion del servidor
+                xhr.onload=function(){
+                    if(xhr.status===200){
+                        resolve(JSON.parse(xhr.responseText))
+                    }else{
+                        reject(xhr.statusText);
+                    }
+                }
+                xhr.send()
+            });
+        }
+
+        ObtenerUsuarios()
+        .then(function(usaurios){
+            console.log(usuarios)
+        })
+        .catch(function(error){
+            console.error(error);
+        })
+
+    </script>
+</body>
+</html>

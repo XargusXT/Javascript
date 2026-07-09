@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //while
+        let f=1;
+        while(f<10){
+            document.writeln("vuelta numero ",f);
+            document.writeln("<br>");
+            f++;
+        }
+        document.writeln("End loop");
+
+        let x=1,suma=0,valor;
+
+        while(x<=5){
+            valor=parseInt(prompt('Ingrese valor'));
+            suma+=valor;
+            x++;
+            document.writeln("EL valor actual es ",suma);
+            document.writeln("<br>");
+        }
+
+        //do while
+        let valor1;
+        do{
+            valor1=parseInt(prompt("Ingrese un valor,Ingrese valor 1 para salir"));
+            document.writeln("Ingreso el valor ",valor1);
+            document.writeln("<br>");
+        }while(valor1 !=1);
+
+        //for
+
+        for(let index=1;index<=10;index++){
+            document.writeln("Valor actual: ",index);
+            document.writeln("<br>");
+        }
+
+        const frutas=['manzans','uvas','manzanas','peras'];
+        for(let i=0;i<frutas.length;i++){
+            document.writeln(frutas[i]);
+            document.writeln("<br>");
+        }
+
+        //for in: es un bucle q se usa un rango de valores especificos tomando como condicion un objeto con valor definido,osea,strings,arrays y demas
+
+        let palabra='Javascript';
+
+        for(let f in palabra){
+            document.writeln(f,'<br>');//traera los numeros
+            document.writeln(palabra[f],'<br>');//traera los valores de dicha posicion
+        }
+
+        //ejemplo,ejercicio numero 1,de una palabra q ponga el usuario debe contar cuantas vocales hay
+
+        let vocal=0;
+        palabra_usuario=prompt("Dime una palabra:");
+        for(let x in palabra_usuario){
+            if(palabra_usuario[x]=='a'||palabra_usuario[x]=='e'||palabra_usuario[x]=='i'||palabra_usuario[x]=='o'||palabra_usuario[x]=='u'){vocal++;}
+            document.writeln("Hay ",vocal," vocales en la palabra");
+        }
+
+
+    </script>
+</body>
+</html>

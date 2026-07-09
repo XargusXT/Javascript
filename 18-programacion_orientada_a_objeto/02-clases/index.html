@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class Persona{//se crea la clase
+            nombre="Homero";
+            apellido="Simpson";
+            direccion="Ave. Siempreviva 742";
+            telefono=5553472;
+            email='amantedelacomida@aol.com';
+
+            trabajar(){
+                return "trabaja en la planta nuclear";
+            }
+
+            estudiar(){
+                return "Escuela primaria de SpringField";
+            }
+
+        }//una clase esta compuesta por atributos y metodos
+
+        //crear un objeto
+        const homero=new Persona();//definicion de objeto en Javascript
+        document.writeln("Nombre:",homero.nombre," ",homero.apellido);
+        document.writeln('<br>');
+        document.writeln(homero.trabajar());
+        document.writeln('<br>');
+        document.writeln('<br>');
+        const Bart=new Persona();
+        document.writeln("Bart"," ",Bart.apellido);
+        document.writeln('<br>');
+        document.writeln('Estudia en la ',Bart.estudiar());
+    </script>
+</body>
+</html>

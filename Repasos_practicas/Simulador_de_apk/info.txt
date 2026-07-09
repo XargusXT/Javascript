@@ -1,0 +1,5 @@
+Vamos a hacer una apk llamada viajando,la cual se
+centrara en Gestionar la ruta de ciertos omnibus,
+cada uno de ellos debe mostrarse el numero de la ruta,
+hora de llegada,hora de salida,pero en la parte superior debe mostrarse
+un pequenio reloj

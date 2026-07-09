@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Gestor de Tareas</title>
+</head>
+<body>
+    <h1>Gestor de Tareas</h1>
+    Coloca la tarea:<input type="text" id="CampoTexto" onclick="Vaciar()"><button id="Boton" onclick="Agregar()">Gestionat Tarea</button>
+    <ul id="Lista">
+
+    </ul>
+    <script>
+        function Vaciar(){
+            let texto=document.getElementById('CampoTexto');
+            texto.value="";
+        }
+        class Work{
+            constructor(tarea){
+                this.tarea=tarea;
+            }
+
+            MostrarInformacion(){
+                return `${this.tarea}`;
+            }
+        }
+
+        function Agregar(){
+            let texto=document.getElementById('CampoTexto').value;
+            let objeto=new Work(texto);
+            let lista=document.getElementById('Lista');
+            item=document.createElement('li');
+            item.innerText=objeto.MostrarInformacion();
+            lista.appendChild(item);
+        }
+    </script>
+</body>
+</html>

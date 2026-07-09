@@ -1,0 +1,13 @@
+{
+    "nombre":"Satouru Gojo",
+    "edad":24,
+    "profesion":{
+        "centro":"escuela",
+        "ocupacion":"maestro",
+        "otra_ocupacion":true
+    },
+    "direccion":{
+        "pais":"Japon",
+        "perfectura":"Kyoto"
+    }
+}

@@ -1,0 +1,18 @@
+AXios:
+-tiene una sintaxis mas simle
+-manejo automatico de errrores
+-solicitudes simultaneas:
+axios.all()
+axios.spread()
+-intercepta solicitues
+
+localmente
+npm install axios
+
+para ver en axios es:
+
+axios.get('url)
+.then(que quieres que se haga)
+.catch(para atrapar errores)
+
+para insertar nuevas cosas

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!--
+    -->
+    <button id="miboton">Abrir Menu</button>
+    <ul id="mimenu" style="display: none;">//para esconder todas las opciones
+        <li>Opcion1</li>
+        <li>Opcion2</li>
+        <li>Opcion3</li>
+    </ul>
+    <script>
+        let menu=document.getElementById('mimenu');
+        let boton=document.getElementById('miboton');
+
+        boton.addEventListener('click',function(event){
+            menu.style.display='block';//bloquea la propiedad del display,va a evitar que el display de menu cumpla su funcion
+        });
+
+        boton.addEventListener('mouseover',function(event){
+            menu.style.display='block';//bloquea la propiedad del display,va a evitar que el display de menu cumpla su funcion
+        });
+
+        boton.addEventListener('mouseout',function(event){
+            menu.style.display='none';//bloquea la propiedad del display,va a cambiar que el display de menu cumpla su funcion
+
+        });
+
+        boton.addEventListener('mousemove',function(event){
+            console.log('Posicion x:'+event.clientX+" Posicion Y:"+event.clientY)//propiedad de evento de mouse para saber la ubicacion en x y y
+
+        });
+
+        //mousemove-cuando mueves el mouse sera capturado
+    </script>
+</body>
+</html>

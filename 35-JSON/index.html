@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON</title>
+</head>
+<body>
+    <div id="nombre"></div>
+    <script>
+        let datoJson;
+        let xhr=new XMLHttpRequest();
+        xhr.open('GET','Persona.json',true);//necesitamos un metodo ,luego una url,por ultimo un booleano que diga si el proceso va a ser asincronico
+        /*Cuando una solicitud es asincrona se envia en segundo plano mientras el codigo JS continua ejecutandose
+        COn asincronico se refiere a sincronia,que se basa en hacer las cosas en el orden de pedido,mientras que el asincronico se realiza todo a la vez*/
+//para hacerlo por lo general es por un archivo xml.http request,es un objeto de JS para hacer eso,recuperar datos de un archivo JSON y almacenarlo en una variable
+        xhr.responseType='json';//tipo de respuesta igual a json,osea que estara esperando un tipo de formato json antes de almacenarlo en la variable,todo lo que reciba va a seguir funcionando una vez que se almacene en la variable
+        xhr.onload=function(){
+            if(xhr.status===200){
+                //si la propiedadestado de la solicitud es identico a 200
+                datoJson=xhr.response;//almacenar el contenido de xhr
+                let elemento=document.getElementById('nombre');
+                elemento.textContent=datoJson.nombre;
+            }else{
+            //manejar el error
+            
+        }
+        }
+        xhr.send();
+        //solo funciona si el archivo .json esta en la misma carpeta,sino hay q iniciar una ruta en el xhr.open
+
+        //tambien hay una forma por la libreria fetch,significa extraer o recuperar,funcion nativa de javascript para recuperar informacion de forma asincrona al igual q xml,alternativa a xmlhttpRequest
+        /*
+        tiene una interfaz simple y facil de usar
+        La funcion fetch recibe el url del recurso:osea
+        fetch(url)devuelve una promesa que se resuelve con la respuesta del servidor
+        promesa:objeto que representa un valor o a una operacion que puede estar disponible ahora o  mas tarde
+        
+        */
+    </script>
+</body>
+</html>

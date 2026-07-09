@@ -1,0 +1,11 @@
+Es una funcion que se crea ,para que cuando se toque un valor de nuestro formulario 
+pase algo:ejemplo,quiero q se borre el texto de cuando toque un input:
+
+seria en los atributos de la eqtiqueta input:
+onfocus="Metodo(this)"
+
+<script>
+	function Metodo(variable){
+	variable.value='';
+	}
+</script>

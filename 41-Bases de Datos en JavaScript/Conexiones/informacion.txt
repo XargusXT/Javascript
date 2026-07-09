@@ -1,0 +1,17 @@
+Crear
+
+insert into [tabla] values([valores])
+
+consultar
+
+select[columnas] from [tabla] where [condiciones]
+
+modificar
+
+update [tabla] set [columna]=[valor] where [condiciones]
+
+eliminar
+delete from [tabla] where [condiciones]
+
+
+

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    Tiempo de la alarma en segundos:<input onfocus="vaciar(this)" type="number" id="tiempo_elegido">
+    <!--Los temporizadores son importantes,gracias a la funcion SetTimeOut(),es una funcion interna,
+    hace que tras cierto periodo de tiempo que ejecute una accion pre elaborada-->
+    <button onclick="Comenzar_tiempo()">
+        Alarma
+    </button>
+    <script>
+        
+        function vaciar(variable){
+            variable.value='';
+        }
+        function Comenzar_tiempo(){
+            let tiempo=document.getElementById('tiempo_elegido').value;
+            tiempo*=1000;
+            setTimeout(TiempoCumplido,tiempo);//creamos una funcion interna timeout que luego de pasar 5000 miisegundos va a ejecutar la funcion TiempoCumplido
+        }
+
+        function TiempoCumplido(){
+            alert('Tiempo transcurrido');//mostrara mensaje
+        }
+    </script>
+</body>
+</html>

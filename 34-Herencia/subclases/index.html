@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //toda clase debe tener 1 constructor,si tiene mas de uno nos manda un error
+        /*
+        si no tiene asigna uno
+
+        sintaxis:
+        constructor(parametros){
+        this.parametros=parametros
+        }
+
+        se debe realizar antes de cualquier otra variable o funcion
+        */
+
+        /*
+        subclase:clase q hereda de otra
+        */
+
+        class Deportista{
+            constructor(nombre,edad){
+                this.nombre-nombre;
+                this.edad=edad;
+            }
+        }
+
+        /*
+        extends se refiere q la clase q se pone primero va a extenderse,osea heredar de la segunda clase
+        */
+
+        class Futbolista extends Deportista{
+            constructor(nombre,edad,cantidadGoles){
+                super(nombre,edad);//pones aca los atributos q hereda de la super-clase
+                this.cantidadGoles=cantidadGoles;
+            }
+        }
+
+    </script>
+</body>
+</html>

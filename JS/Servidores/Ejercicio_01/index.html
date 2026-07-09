@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input id="titulo" type="text">Titulo <br>
+    <input id="contenido" type="text">contenido <br>
+    <button id="boton">Click aca</button>
+    <script>
+        let titulo =document.getElementById('titulo').value;
+        let contenido =document.getElementById('contenido').value;
+        let boton=document.getElementById('boton');
+
+        boton.addEventListener('click',crearPost(titulo,contenido));
+
+        async function crearPost(titulo,contenido){
+            try{
+                let respuesta=await fetch('https://jsonplaceholder.typicode.com.posts',{
+                    method: "POST",
+                    headers:{
+                        "Content-type":"aplication/json"
+                    } ,
+                    body:JSON.stringify({
+                        tittle:titulo,
+                        body:contenido,
+                        UserId:1
+                    }),
+                })
+                if(!respuesta.ok){
+                    throw new Error("Error",respuesta.statusText);
+                }
+                let data=await(respuesta.json());
+                console.log(data);
+            }catch(error){
+                alert(error);
+            }
+        }
+        /*
+        PAsos:
+        1-Se guardan los valores en las variables
+        2-se hace el evento y  se pasan por parametros las variables 
+        3-Se hace un try catch:
+        en el try:
+        se crea una variable respuesta que sera un fetch con el url y un objeto con la informacion
+        en el objeto:
+        method:sera tipo POST
+        headers:Sera el tipo de elemento que va a esperar
+        body: es el mensaje en si,se usa JSON.stringyfy() para volver el objeto en una cadena de tipo json
+        4-Si la variable respuesta no es aniadida con exito entonces se crea un error que sera el que muestre el error
+        5-Luego se crea una variable data que llevara la respuesta en formato json
+        6-se muestra data por paantalla
+        en el catch:
+        en caso de que no fucione se manda el error
+        */
+    </script>
+</body>
+</html>

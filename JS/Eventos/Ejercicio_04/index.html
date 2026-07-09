@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>
+            Ejercicio 4: Detectar teclas presionadas
+        </h1>
+        <p>Objetivo: Escuchar el evento keydown y mostrar qué tecla se presionó.</p>
+    </header>
+    <hr>
+    <h2>Toca cualquier letra</h2>
+
+    <script>
+        document.addEventListener('keydown',function(event){
+            alert(`La tecla que presiono fue ${event.key}`)
+        })
+    </script>
+</body>
+</html>

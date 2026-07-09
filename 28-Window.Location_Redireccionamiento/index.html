@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    Ir a wikipedia.com
+    <input type="button" value="ir" onclick="redireccionar()">
+    <script>
+        //redireccionar es para redirigir al usuario a otra pagina mediante un enlace,a esto se le llama redireccionamiento de pagina,
+        //se hace con location q es una propiedad del objeto windows
+        function redireccionar(){
+            if(window.confirm('DESEA SALIR DE LA PAGINA?:')){//se lanza una confirmacion de que si estas seguro que deseas salir de esta pagina
+                window.location()='https://wikipedia.com';//si dice que si,entonces usa la funcion location() y la igualas al lugar donde quieras ir 
+            }
+        }
+    </script>
+</body>
+</html>

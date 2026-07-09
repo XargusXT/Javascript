@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!--Callbacks() se refiere en el algor ingles cuando llamas a alguien y esa persona no responde,pero al tiempo te deuvuelve la llamada-->
+    <script>
+        function AvanzaFila(callback){//puedes poner cualquier palabra
+            setTimeout(function(){
+                console.log('Tu turno a llegado');
+                callback();
+            },5000);
+        }
+
+        function llamada(){
+            console.log('Te presentas a tu turno');
+        }
+
+        console.log('llegas a la fila')
+        AvanzaFila(llamada);//luego de 5 segundos se mostrara la consola
+        //Callback en programacion
+        console.log('te vas a comprar cafe')
+
+        /*
+        Ejemplo de la vida real,estas en una fila para comprar algo,pero para no perder al tiempo ,vas a otro lado a comprar otra cosa mientras esperas a q
+        llegue tu turno de compras.Entonces,imaginas que delante tienes a una persona y le dices,voy a comprar otra cosa,me avisas cuando llegue mi turno
+
+        UN CALLBACKS() ES COMO LA PERSONA QUE TE VA A AVISAR CUANDO TU TURNO ALLA LLEGADO
+
+        LOS CALLBACKS SON UNAS FUNCIONES QUE SE PASAN COMO PARAMETRO A OTRA FUNCION Y QUE SE EJECUTAN LUEGO DE Q LA FUNCION PRINCIPAL SE TERMINA
+
+        EJEMPLO:
+
+        function funcionPrincipal(callback){
+        //codigo
+
+        //llamada
+        callback();
+        }
+
+        function functionCallback(){
+        //codigo de la funcion callback
+        }
+
+        //lamada
+
+        functionPrincipal(functionCallback);
+        */
+
+
+    </script>
+</body>
+</html>

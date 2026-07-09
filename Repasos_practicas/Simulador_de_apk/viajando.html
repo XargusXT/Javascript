@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Viajando</title>
+</head>
+<body onload="Tiempo()">
+    <header>
+        <h4 id="hora">00:00:00</h4>
+        <h1 id="Letrero">Bienvenido a Viajando</h1>
+    </header>
+    <main>
+        <h2>Seccion De Agregado</h2>
+        Parada inicial:<input type="text" id="Pinicial" placeholder="Coloca aqui la parada inicial..." ><br>
+        Parada final:<input type="text" id="Pfinal" placeholder="Coloca aqui la parada final..."><br>
+        Numero de la ruta:<input type="text" id="ruta"><br>
+        Hora de salida:<input type="number" id="Hora" ><br>
+        Minuto de salida:<input type="number" id="Minuto" ><br>
+        <h5><Strong>Importante:Para que el software funcione correctamente debe cumplirse que:</Strong></h5>
+        <h6>
+            <ol>
+                <li>Tanto las horas ,como los minutos deben estar entre los 0 a 23 horas y 0 a 59 minutos.</li>
+                <li>No dejar ninguna casilla en blanco.</li>
+            </ol>
+            <cite>Gracias por su comprension</cite>
+        </h6>
+        <button id="boton" onclick="Agregar()">Agregar Ruta al Sistema</button>
+        <h3>Lista de rutas:</h3>
+        <ul id="Lista"></ul>
+        <script>
+            class Rute{
+                constructor(Pinicial,Pfinal,ruta,Hora,Minuto){
+                    this.Pinicial=Pinicial;
+                    this.Pfinal=Pfinal;
+                    this.ruta=ruta;
+                    this.Hora=Hora;
+                    this.Minuto=Minuto;
+                }
+
+                MostrarInformacion(){
+                    return `Ruta No.${this.ruta} Parada Inicial:${this.Pinicial} Parada final:${this.Pfinal} Hora de salida:${this.Hora}:${this.Minuto}`;
+                }
+            }
+
+            /*function Vaciar(){
+                let ruta=document.getElementById('ruta');
+                let Pinicial=document.getElementById('Pinicial');
+                let Pfinal=document.getElementById('Pfinal');
+                let Hora=document.getElementById('Hora');
+                let Minuto=document.getElementById('Minuto');
+
+                Pinicial.value="";
+                Pfinal.value="";
+                ruta.value="";
+                Hora.value="";
+                Minuto.value="";
+            }*/
+
+            function Agregar(){
+                let ruta=document.getElementById('ruta').value;
+                let Pinicial=document.getElementById('Pinicial').value;
+                let Pfinal=document.getElementById('Pfinal').value;
+                let Hora=document.getElementById('Hora').value;
+                let Minuto=document.getElementById('Minuto').value;
+                if(Hora>23 || Hora < 0){alert("Error al ingresar la Hora");}
+                else if(Minuto>59 || Minuto<0){alert("Error al ingresar los minutos");}
+                else if(ruta=="" ||Pinicial==""||Pfinal==""||Hora==""||Minuto==""){
+                    alert("Ha cometido un error al ingresar los datos:No puede dejar espacios vacios");
+                }else{
+                let Vehiculo=new Rute(Pinicial,Pfinal,ruta,Hora,Minuto);
+                let item=document.createElement('li');
+                let lista=document.getElementById('Lista');
+                item.innerText=Vehiculo.MostrarInformacion();
+                lista.appendChild(item);
+                }
+            }
+
+            function Tiempo(){
+                setInterval(tictac,1000);
+            }
+
+            function tictac(){
+                let horita=document.getElementById('hora');
+                let temporizador=new Date();
+                let hora=String(temporizador.getHours()).padStart(2,"0");
+                let minutos=String(temporizador.getMinutes()).padStart(2,"0");
+                let segundos=String(temporizador.getSeconds()).padStart(2,"0");
+                let tiempoActual=hora+":"+minutos+":"+segundos;
+                horita.textContent=tiempoActual;
+            }
+        </script>
+    </main>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h5>Funciones Open y confirmar</h5>
+    <form >
+        Abrimos en otra pestania
+        <input type="button" value="Abrir" onclick="abrir()"><br><br>
+        Abrir en otra ventana
+        <input type="button" value="Abrir" onclick="ventana()"><br><br>
+        <input type="button" value="Salir" onclick="confirmar()">
+
+        <script>
+            function abrir(){
+                let ventana=open();//funcion interna de Javascript
+                ventana.document.writeln('Soy otra pagina web');
+            }
+
+            function ventana(){
+                let ventana=open('','','width=400,height=250');//define el tamanio de una nueva pagina,las comillas solas indican que debe abrirse la pagina como una externa
+                //si quitamos las comillas no va a salir como una ventana,sino como una pestania
+                ventana.document.writeln('Soy otra pagina');
+            }
+
+            function confirmar(){
+                let respuesta=confirm('DESEA SALIR DE LA PAGINA?:');//confirm es una funcion interna de javascript q realiza una pregunta con dos posibilidades ,ok o cancel
+                //esa respuesta se guarda en la variable
+                if(respuesta==true){//si la respuesta del usuario es ok
+                    window.close();//cierra el navegador
+                }
+            }
+        </script>
+    </form>
+</body>
+</html>

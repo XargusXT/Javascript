@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>Practica No.03</h1>
+        <p>Boton que cambia el color cuando lo tocas</p>
+    </header>
+    <button id="boton">Toca para cambiar el color del boton</button>
+    <script>
+        let boton=document.getElementById('boton');
+        let flag=false;
+
+        function CAmbiarColor(){
+            
+            boton.style.background="linear-gradient(45deg,black,white)";
+            boton.style.color='green';
+            boton.textContent='Activado'
+            flag=true;
+
+        }
+
+        if(flag==false){boton.addEventListener('click',CAmbiarColor);}
+
+        
+    </script>
+</body>
+</html>

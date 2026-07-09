@@ -1,0 +1,4 @@
+Se pone en los imputs radio
+
+para verificar si esta seleccionado es con un if ,con el siguiente algoritmo:
+if(document.getElementById('id_del_valor').checked)

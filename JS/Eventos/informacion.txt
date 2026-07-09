@@ -1,0 +1,27 @@
+ Ejercicio 1: Prevenir el envío de un formulario
+Objetivo: Capturar el evento submit y evitar que el formulario se envíe.
+<form id="miFormulario">
+  <input type="text" placeholder="Escribe algo" />
+  <button type="submit">Enviar</button>
+</form>
+
+<script>
+  const formulario = document.getElementById('miFormulario');
+
+  formulario.addEventListener('submit', function(evento) {
+    evento.preventDefault(); // Evita que se recargue la página
+    alert('Formulario detenido. Aquí podrías validar los datos.');
+  });
+</script>
+
+
+
+🧪 Ejercicio 2: Enlaces que no navegan
+Objetivo: Capturar el clic en un enlace y evitar que redirija.
+
+
+🧪 Ejercicio 3: Botón que cambia color al hacer clic
+
+
+🧪 Ejercicio 4: Detectar teclas presionadas
+Objetivo: Escuchar el evento keydown y mostrar qué tecla se presionó.

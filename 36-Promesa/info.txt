@@ -1,0 +1,26 @@
+Una promesa es una declaracion que no se resuelve de inmediato,sino que se va a resolver con el tiempo
+Cuando le hacemos una peticion a un servidor para recibir los datos de un archivo .json lo que obtenemos es un objeto con el valor de la peticion y a ese objeto le llamamos
+promesa
+
+Una promesa:
+-puede ser cumplida con exito
+-rechazada con un error
+-pendiente de completarse
+
+Es asincrona
+
+Ejemplo: yo le hago una peticion a un servidor y entonces la promesa es lo que hare en caso de que sea correcto la peticion o si hay un error,osea,el que hacer en cada condicion
+
+Metodos principales:
+GET-obtener informacion de un servidor
+POST-enviar informacion
+PUT-actualizar un recurso
+DELETE-eliminar un recurso
+
+Respuestas:
+Van a trar consigo un codigo de estado http que va a indicar el estado de si acepto o no nuestras solicitudes
+200-respuesta correcta
+201-elemento creado
+204-respuesta vacia
+400-solicitud incorrecta
+401-Solicitud no autorizada por el servidor

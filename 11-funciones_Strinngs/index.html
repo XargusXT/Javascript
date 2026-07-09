@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        /*Las funciones Strings son funciones internas del lenguaje
+        permiten manipular cadenas de texto segun nuestra necesidad
+        */
+        let palabra="JAvaScript";
+        document.writeln('la palabra es ',palabra);
+        document.writeln('<br>');
+
+        //cantidad de caracteres
+        document.writeln('cantidad de letras:',palabra.length);
+        document.writeln('<br>');
+        /*mostrar la cantidad de caracteres especifico de una variable
+        dentro del parentesis de slice se pone desde donde empieza hasta donde
+        quieres q se muestre
+        */
+        document.writeln('primeras 4 letras:',palabra.slice(0,4));
+        document.writeln('<br>');
+
+        /*mostrar la cantidad de caracteres especifico de una variable
+        dentro del parentesis de substring se pone desde donde empieza hasta donde
+        quieres q se muestre
+        */
+        document.writeln('primeras 4 letras:',palabra.substring(0,4));
+        document.writeln('<br>');
+
+        //cambiar valores en un texto
+        //Significa q en donde ponga la cadena q pones de primera se
+        //sustituya con la segunda cadena q pones
+
+        let saludo="Hola a todos";
+
+        saludo=saludo.replace('Hola','Adios');
+        document.writeln(saludo);
+        document.writeln('<br>');
+
+        //poner palabras en mayusculas
+        document.writeln('en  mayusculas:',palabra.toUpperCase());
+        document.writeln('<br>');
+
+        //poner palabras en minusculas
+        document.writeln('en  mayusculas:',palabra.toLowerCase());
+        document.writeln('<br>');
+
+        //unir texto
+        let palabra2='Curso de ';
+        document.writeln('unir palabras:',palabra2.concat(palabra));
+        document.writeln('<br>');
+
+        //acortar espacios entre textos
+        let palabra3='        Hola        ';
+        document.writeln(palabra3);//el navegador no pone los espacios,pero en aplicaciones si son visibles
+        document.writeln('<br>');
+        document.writeln(palabra3.trimStart());//eliminar al inicio
+        document.writeln('<br>');
+        document.writeln(palabra3.trimEnd());//eliminar al final
+        document.writeln('<br>');
+        document.writeln(palabra3.trim());//eliminar los espacios tanto de la derecha como de la izquierda
+
+        //cortar cantidad de caracteres de una palabra
+        document.writeln('<br>');
+        document.writeln(palabra.split('Script'));//corta de la variable palabra la parte del Script
+
+    </script>
+</body>
+</html>
